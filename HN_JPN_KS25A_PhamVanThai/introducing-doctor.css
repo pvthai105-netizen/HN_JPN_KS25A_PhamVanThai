@@ -1,0 +1,38 @@
+body{
+    font-family: cursive;
+    background-color:#fff7ed;
+}
+h1{
+    background-color: #fde68a;
+    color:#78350f;
+    text-align: center;
+}
+h3 {
+    color: #78350f;
+    background-color: #fed7aa;
+    text-align: center;
+}
+a:hover{
+    background-color: #78350f;
+    color:#fcfcfc
+}
+a{
+    text-align: center;
+    text-decoration: none;
+    color:#78350f;
+}
+div{
+    text-align: center;
+}
+header{
+    background-color:rgb(253, 253, 253);
+}
+footer{
+    text-align: center;
+    background-color: #78350f;
+    color:#ffffff
+}
+ol li:hover{
+    background-color: #78350f;
+    color:#f2c200
+}
